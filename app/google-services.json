@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1031611135782",
+    "firebase_url": "https://proyectotfg-julianlozano-p1-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "proyectotfg-julianlozano-p1",
+    "storage_bucket": "proyectotfg-julianlozano-p1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031611135782:android:5008e4eb7f7ccf1e4873e7",
+        "android_client_info": {
+          "package_name": "com.example.proyectotfg_julianlozano"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8YTFsiaP__VsQdaSDMioko7cW_9pNb0Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

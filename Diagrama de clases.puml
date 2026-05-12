@@ -1,0 +1,179 @@
+@startuml
+class com.example.proyectotfg_julianlozano.proyectotfg.servidorComida.Tiempo {
+- int Id
+- String Duracion
++ String toString()
++ int getId()
++ void setId(int)
++ String getDuracion()
++ void setDuracion(String)
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.servidorComida.ListaComidasActivity {
+# void onCreate(Bundle)
+}
+
+class com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.CategoriaAdap {
+~ ArrayList<Categoria> items
+~ Context context
++ CategoriaAdap.viewholder onCreateViewHolder(ViewGroup,int)
++ void onBindViewHolder(CategoriaAdap.viewholder,int)
++ int getItemCount()
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.CategoriaAdap$viewholder {
+~ TextView tituloTxt
+~ ImageView pic
+}
+
+class com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.MejoresValoradosAdap {
+~ ArrayList<Comidas> items
+~ Context context
++ MejoresValoradosAdap.viewholder onCreateViewHolder(ViewGroup,int)
++ void onBindViewHolder(MejoresValoradosAdap.viewholder,int)
++ int getItemCount()
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.MejoresValoradosAdap$viewholder {
+~ TextView tituloTxt
+~ ImageView pic
+}
+
+class com.example.proyectotfg_julianlozano.proyectotfg.DataBaseActivity {
+~ FirebaseAuth Mauth
+~ FirebaseDatabase database
++ String TAG
+# void onCreate(Bundle)
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.IntroActivity {
+~ Button IniciarSesion
+# void onCreate(Bundle)
+- void setVariable()
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.RegisterActivity {
+~ Button Registrar
+~ EditText email
+# void onCreate(Bundle)
+- void setVariable()
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.servidorComida.Comidas {
+- int IdCateg
+- String Descripcion
+- boolean MejoresValorados
+- int Id
+- String Imagen
+- int LocalizacionId
+- double Precio
+- int PrecioId
+- double Puntuacion
+- int TiempoId
+- int TiempoDur
+- String Titulo
+- int NumeroDeProd
++ String toString()
++ int getNumeroDeProd()
++ void setNumeroDeProd(int)
++ String getTitulo()
++ void setTitulo(String)
++ int getTiempoDur()
++ void setTiempoDur(int)
++ int getTiempoId()
++ void setTiempoId(int)
++ double getPuntuacion()
++ void setPuntuacion(double)
++ int getPrecioId()
++ void setPrecioId(int)
++ double getPrecio()
++ void setPrecio(double)
++ int getLocalizacionId()
++ void setLocalizacionId(int)
++ String getImagen()
++ void setImagen(String)
++ int getId()
++ void setId(int)
++ boolean isMejoresValorados()
++ void setMejoresValorados(boolean)
++ String getDescripcion()
++ void setDescripcion(String)
++ int getIdCateg()
++ void setIdCateg(int)
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.servidorComida.Precio {
+- int Id
+- String Rango
++ String toString()
++ int getId()
++ void setId(int)
++ String getRango()
++ void setRango(String)
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.LoginActivity {
+~ Button inisesion
+~ EditText email1
+# void onCreate(Bundle)
++ void setVariable()
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.MainActivity {
+~ ProgressBar progressBar
+~ RecyclerView valoradosView
+~ RecyclerView categoriaView
+# void onCreate(Bundle)
+- void iniciarMjrValor()
+- void iniciarCategoria()
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.servidorComida.Localizacion {
+- int Id
+- String local
++ String toString()
++ int getId()
++ void setId(int)
++ String getLocal()
++ void setLocal(String)
+}
+
+
+class com.example.proyectotfg_julianlozano.proyectotfg.servidorComida.Categoria {
+- int id
+- String ImagenC
+- String Nombre
++ String getNombre()
++ void setNombre(String)
++ int getId()
++ void setId(int)
++ String getImagenC()
++ void setImagenC(String)
+}
+
+
+
+
+androidx.appcompat.app.AppCompatActivity <|-- com.example.proyectotfg_julianlozano.proyectotfg.servidorComida.ListaComidasActivity
+com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.Adapter <|-- com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.CategoriaAdap
+com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.CategoriaAdap +.. com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.CategoriaAdap$viewholder
+com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.ViewHolder <|-- com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.CategoriaAdap$viewholder
+com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.Adapter <|-- com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.MejoresValoradosAdap
+com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.MejoresValoradosAdap +.. com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.MejoresValoradosAdap$viewholder
+com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.ViewHolder <|-- com.example.proyectotfg_julianlozano.proyectotfg.Adaptador.MejoresValoradosAdap$viewholder
+androidx.appcompat.app.AppCompatActivity <|-- com.example.proyectotfg_julianlozano.proyectotfg.DataBaseActivity
+androidx.appcompat.app.AppCompatActivity <|-- com.example.proyectotfg_julianlozano.proyectotfg.IntroActivity
+com.example.proyectotfg_julianlozano.proyectotfg.DataBaseActivity <|-- com.example.proyectotfg_julianlozano.proyectotfg.RegisterActivity
+com.example.proyectotfg_julianlozano.proyectotfg.DataBaseActivity <|-- com.example.proyectotfg_julianlozano.proyectotfg.LoginActivity
+com.example.proyectotfg_julianlozano.proyectotfg.DataBaseActivity <|-- com.example.proyectotfg_julianlozano.proyectotfg.MainActivity
+@enduml
